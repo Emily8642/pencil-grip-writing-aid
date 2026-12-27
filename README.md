@@ -1,7 +1,8 @@
 # pencil-grip-writing-aid
 Assistive Pencil Grip / Writing Aid
 
-A simple, open-source piece of assistive technology designed to help individuals who experience pain or difficulty using a standard pencil due to placing excessive downwards force on pencil. Design embeds spring onto pencil between tip and pencil grip to absorb shock and excess force transferred into hand.
+A simple, open-source piece of assistive technology designed to help individuals who experience pain or difficulty using a standard pencil due to placing excessive downwards force on pencil. Design embeds spring onto pencil between tip and pencil grip to absorb shock and excess force transferred into hand. Download the diagram file here: [Diagram of assembled device](Diagram of 3D printed version on pencil.pdf)
+
 
 Disclaimer
 
